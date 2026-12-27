@@ -70,7 +70,7 @@
   
     
       
-<link rel="stylesheet" href="https://npm.webcache.cn/@waline/client@2.15.8/dist/waline.css" integrity="sha384-vltfZtesCdl6NYVcFVcjEaIi5RpNvZe9t7fXvq8twVtcoy+Ub9QgnxUYJmwOhYCK" crossorigin="anonymous">
+<link rel="stylesheet" href="/vendor/waline/2.15.8/waline.css" integrity="sha384-vltfZtesCdl6NYVcFVcjEaIi5RpNvZe9t7fXvq8twVtcoy+Ub9QgnxUYJmwOhYCK" crossorigin="anonymous">
 
     
   
@@ -1164,7 +1164,7 @@
         container.style.display = 'block';
 
         let walineInit;
-        const walineCdn = 'https://npm.webcache.cn/@waline/client@2.15.8/dist/waline.mjs';
+        const walineCdn = '/vendor/waline/2.15.8/waline.mjs';
         const walineIntegrity = 'sha384-9sbqJjrfGjbkI6/PI4nU/MvBfEmkkPC4YK9I4zBeMIf1CVCZdCMH/KinBEAZII/5';
 
         const module = await safeImport(walineCdn, walineIntegrity);
@@ -1172,7 +1172,7 @@
 
         window.walineInstance = walineInit({
           el: '.waline-comment',
-          serverURL: 'https://blog-nine-tau.vercel.app',
+          serverURL: 'https://quiet-stroopwafel-49dae7.netlify.app/waline-api',
           lang: document.documentElement.lang || 'en',
           locale: {},
           emoji: ["https://unpkg.com/@waline/emojis@1.2.0/weibo","https://unpkg.com/@waline/emojis@1.2.0/alus","https://unpkg.com/@waline/emojis@1.2.0/bilibili","https://unpkg.com/@waline/emojis@1.2.0/qq","https://unpkg.com/@waline/emojis@1.2.0/tieba","https://unpkg.com/@waline/emojis@1.2.0/tw-emoji"],
