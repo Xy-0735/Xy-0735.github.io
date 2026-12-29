@@ -4,6 +4,99 @@
   
     
     <entry>
+      <title>微雨手记｜我给自己的 Hexo 博客重做了一个后台</title>
+      <link href="/2026/12/30/%E5%BE%AE%E9%9B%A8%E6%89%8B%E8%AE%B0%EF%BC%8C%E6%88%91%E7%BB%99%E8%87%AA%E5%B7%B1%E7%9A%84Hexo%E5%8D%9A%E5%AE%A2%E9%87%8D%E5%81%9A%E4%BA%86%E4%B8%80%E4%B8%AA%E5%90%8E%E5%8F%B0/"/>
+      <url>/2026/12/30/%E5%BE%AE%E9%9B%A8%E6%89%8B%E8%AE%B0%EF%BC%8C%E6%88%91%E7%BB%99%E8%87%AA%E5%B7%B1%E7%9A%84Hexo%E5%8D%9A%E5%AE%A2%E9%87%8D%E5%81%9A%E4%BA%86%E4%B8%80%E4%B8%AA%E5%90%8E%E5%8F%B0/</url>
+      
+        <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><h2 id="先放一张效果图"><a class="markdownIt-Anchor" href="#先放一张效果图"></a> 先放一张效果图</h2><p><img src="/images/hexopro-studio-home.jpg" alt="微雨手记工作台，左侧是功能菜单，右侧是最近修改的文章和各语言版本" /></p><p><em>这是新版后台的实际界面，截图使用了测试数据。右上角的头像和灵梦的横幅，大家应该都挺眼熟的吧～</em></p><p>去年八月份，我写过一篇 <a href="/2025/08/22/hexo-pro-%E4%BD%A0%E7%9A%84%E5%8D%9A%E5%AE%A2%E5%90%8E%E5%8F%B0%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F/">hexo pro！你的博客后台管理系统</a>，当时还专门录了个视频介绍怎么用。没想到这次再写博客后台，已经开始自己动手改了。</p><p>先交代一下项目的来历。之前用的是 <a href="https://github.com/wuzheng228/hexo-pro">wuzheng228/hexo-pro</a>，这次我保留了原来的登录和后台入口，在自己的 Hexo 项目里重新做了一套日常使用的工作台，给它起了个名字，叫 <strong>微雨手记</strong>。</p><h2 id="一-原来的后台用着好好的为什么还要重做"><a class="markdownIt-Anchor" href="#一-原来的后台用着好好的为什么还要重做"></a> 一、原来的后台用着好好的，为什么还要重做？</h2><p>拿前两天写的《微雨译》举个例子。</p><p>我想写一篇自己做的翻译软件的介绍，把功能讲清楚，放上项目链接，再配一张和博客主题搭得上的封面。这些做完以后，按照我这个博客的习惯，还得准备繁体中文、英文和日文版本。</p><p>于是，一篇文章在我的电脑里就变成了这样：</p><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">微雨译.md</span><br><span class="line">微雨译.zh-TW.md</span><br><span class="line">微雨译.en.md</span><br><span class="line">微雨译.ja.md</span><br></pre></td></tr></table></figure><p>为了方便看，这里把文件名缩短了一下。大家可以想象一下，如果每篇文章的标题都像我那篇《使用 Vercel 部署 Waline 评论系统到 Hexo 博客的完整教程》那么长，再把四份文件平铺到一个列表里，找起文章来有多热闹。</p><p>另外，这一年里博客也添了不少东西。我自己做了个 AI 助手，最近又把 Waline 评论区修了一遍。写完文章想看看助手能不能回答相关问题，或者看看有没有人留言，还得去别的地方找。</p><p>我就想，既然这些东西最后都是给这个博客用的，能不能让我打开一个窗口，就把一篇文章从头到尾弄完？</p><h2 id="二-我平时是怎么用它写文章的"><a class="markdownIt-Anchor" href="#二-我平时是怎么用它写文章的"></a> 二、我平时是怎么用它写文章的？</h2><h3 id="先把同一篇文章放在一起"><a class="markdownIt-Anchor" href="#先把同一篇文章放在一起"></a> 先把同一篇文章放在一起</h3><p>现在打开「文章管理」，一篇文章只占一行。标题旁边有简中、繁中、EN、日语几个按钮，哪一版要改就点哪一版。后来我又加了个 <code>Ctrl + K</code>，有时候只记得标题里有「翻译」两个字，搜一下就能直接进编辑器。</p><p>这里有个和 Reimu 主题有关的小细节。假如我把《微雨译》的英文标题翻译成了很长的一句话，我仍然希望读者在中文页面点一下 English，就能接着读这篇文章。</p><p>所以生成译文时，我把<strong>显示给读者的标题</strong>和<strong>用来对应原文的路径</strong>分开处理。译文有自己的标题和 <code>lang</code>，同时保留原文的日期和基础 <code>permalink</code>。前面的 <code>/en/</code>、<code>/ja/</code> 这些交给主题来处理。</p><h3 id="再让-ai-看看我以前写过什么"><a class="markdownIt-Anchor" href="#再让-ai-看看我以前写过什么"></a> 再让 AI 看看我以前写过什么</h3><p>第一次试着让 AI 写产品介绍，我就发现了一个问题。它能很认真地告诉你一款翻译软件为什么有用，但读者点进来可能就想知道，<strong>我看英文网页的时候，究竟按哪个键能翻译？</strong></p><p>所以现在「AI 创作」里有两块我比较在意的内容。</p><p>一块是<strong>参考旧文</strong>。写小工具时，可以选我以前写的随机数生成器、随机点名工具，看看当时是怎么介绍使用场景、实现过程和演示地址的。写部署教程时，就换成之前那些环境配置和踩坑记录。懒得选的话，也可以让后台按选题自动找两篇。</p><p>另一块是<strong>我自己提供的资料</strong>。比如微雨译里按 <code>Ctrl + Alt + T</code> 开始屏幕翻译，按住 <code>Ctrl + Alt + V</code> 可以临时看原文。这样的细节，还是得我把自己做过、试过的东西写进去。旧文章能教它怎么写，教不了它我这次到底做了什么。</p><h3 id="当然封面还是得有灵梦"><a class="markdownIt-Anchor" href="#当然封面还是得有灵梦"></a> 当然，封面还是得有灵梦</h3><p><img src="/images/covers/reimu-9ebf4e82f6662c248608d47e.png" alt="博丽灵梦在神社里用笔记本阅读译文，屏幕上方浮着两张翻译卡片" /></p><p>这张就是给《微雨译》生成的封面。我挺喜欢屏幕上飘起来的那两张小卡片，一张原文，一张译文。要是把电脑换成一摞文件，旁边再放上改名前后的文件名，又可以拿来讲另一个软件了。</p><p>现在生成草稿时可以勾选灵梦主题封面，也可以自己补一句想要的场景。已经写好的文章，打开编辑器里的「封面与翻译」就能单独补图、补译文，不用为了换张图把全文重写一遍。</p><p>这部分用的是我电脑上已经登录的 Codex，会消耗相应额度。博客右下角陪大家聊天的 AI 助手走的是另一套配置，两边的用途也不一样。</p><h2 id="三-做好以后我自己第一个用出了-404"><a class="markdownIt-Anchor" href="#三-做好以后我自己第一个用出了-404"></a> 三、做好以后，我自己第一个用出了 404</h2><p>当时我把《微雨译》从草稿转成文章，打开本地博客，首页已经能看到它了。点一下标题，404。</p><p>返回首页，文章还在。再点，还是 404。</p><p>一开始看着文件名里又有中文又有空格，我还以为是链接的问题。后来顺着 Reimu 的多语言生成逻辑往下看，才发现本地服务第一次生成页面时，就把当时的文章列表缓存下来了。后面多了一篇文章，首页已经更新，负责生成文章详情页的那一部分却还在翻旧名单。</p><p>这也解释了为什么重启以后它又能打开了。</p><p>最后我在本地预览的生成流程里，让相关的多语言生成器和辅助函数在重新生成前刷新。验证时特意保持服务一直开着，先加入一篇中文文章，再补上三种译文，逐个检查链接和正文。</p><p>顺手也把后台的预览分成了两种：</p><ul><li><strong>阅读预览</strong>，还在写的草稿也能看，主要检查文字、图片和排版。</li><li><strong>本地文章</strong>，转成文章以后打开真正的博客页面，看看套上 Reimu 主题是什么效果。</li></ul><p>以前我看到「生成成功」就觉得差不多了。现在还得点进去看看，毕竟读者也要点这一下。</p><h2 id="四-还有几个自己每天会用到的小功能"><a class="markdownIt-Anchor" href="#四-还有几个自己每天会用到的小功能"></a> 四、还有几个自己每天会用到的小功能</h2><ul><li><strong>本机暂存和历史版本</strong>。写到一半跑去改别的文章，回来可以继续写。恢复旧版本时先放进编辑区，看过再决定要不要保存。</li><li><strong>页面与外观</strong>。「关于」和「友情链接」可以直接修改。最近加的「产品」页也能在这里换跳转地址，以后哪个软件有了独立官网，就把那张卡片指过去。</li><li><strong>评论管理</strong>。可以查看待审核留言、搜索评论，用绑定好的 QQ 扫码登录 Waline。终于不用再猜哪一个密码是评论后台的了。</li><li><strong>专注写作</strong>。收起侧栏，调大字号，晚上换成深色。还加了个可选的 45 分钟休息提醒，至于提醒完我会不会真的站起来，那就另说了。</li></ul><p>发布这一步我特意留了个确认。后台先在单独的目录里生成网站，列出这次有哪些文件变化。哪怕我今天只改了一篇文章，看到一大串意料之外的删除，也还有机会停下来检查。</p><h2 id="五-后面会开源吗"><a class="markdownIt-Anchor" href="#五-后面会开源吗"></a> 五、后面会开源吗？</h2><p><strong>会，后面我会把这套后台整理好，放到 GitHub 上供大家使用。</strong></p><p>现在它还挺认主的。比如写稿时默认考虑的是我这套四语言目录，换封面时惦记的是灵梦，评论管理接的是 Waline。总不能大家装完以后，打开工作台，第一句话都是「你好，微雨扬」吧。</p><p>开源之前，我打算先把站点信息、主题适配和个人配置拆出来，把安装步骤、示例配置和需要自己准备的服务写清楚。只想用 Markdown 编辑器的朋友，也应该能跳过 AI 和评论系统的配置，先把第一篇文章写出来。</p><p>等仓库公开了，我会把 GitHub 地址补在这里，也会放到博客的<a href="/apps/">产品页</a>。</p><p>最后想问问同样在用 Hexo 的朋友，你们写博客时最想省掉哪一步？是每次都要处理图片，还是改了半天配置，最后发现忘了重启本地服务？</p><p>后面这个我最近确实很有发言权。</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> hexo </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 编程开发 </tag>
+            
+            <tag> 作品分享 </tag>
+            
+            <tag> 网页设计 </tag>
+            
+            <tag> HexoPro </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>域名到期后，我把博客的 Waline 评论区救回来了</title>
+      <link href="/2026/12/30/%E5%9F%9F%E5%90%8D%E5%88%B0%E6%9C%9F%E5%90%8E%EF%BC%8C%E6%88%91%E6%8A%8A%E5%8D%9A%E5%AE%A2%E7%9A%84Waline%E8%AF%84%E8%AE%BA%E5%8C%BA%E6%95%91%E5%9B%9E%E6%9D%A5%E4%BA%86/"/>
+      <url>/2026/12/30/%E5%9F%9F%E5%90%8D%E5%88%B0%E6%9C%9F%E5%90%8E%EF%BC%8C%E6%88%91%E6%8A%8A%E5%8D%9A%E5%AE%A2%E7%9A%84Waline%E8%AF%84%E8%AE%BA%E5%8C%BA%E6%95%91%E5%9B%9E%E6%9D%A5%E4%BA%86/</url>
+      
+        <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><h2 id="写在前面"><a class="markdownIt-Anchor" href="#写在前面"></a> 写在前面</h2><p>去年九月份我写过一篇<a href="/2025/09/01/%E4%BD%BF%E7%94%A8Vercel%E9%83%A8%E7%BD%B2Waline%E8%AF%84%E8%AE%BA%E7%B3%BB%E7%BB%9F%E5%88%B0Hexo%E5%8D%9A%E5%AE%A2%E7%9A%84%E5%AE%8C%E6%95%B4%E6%95%99%E7%A8%8B/">使用 Vercel 部署 Waline 评论系统到 Hexo 博客的完整教程</a>，教大家怎么给自己的博客加上评论区。结果一年多过去了，轮到我自己翻着这篇教程修评论区了😂</p><p>事情的起因很简单，我在腾讯云买的域名到期了。</p><p>博客本身一直放在 GitHub Pages 上，原来的地址也能用。平常写写文章，偶尔折腾一下网页，为了让大家给我留个言，每年还得记着续一次域名，我想了想，还是算了。</p><p>那就换回原来的地址呗。结果文章能打开，翻到最下面，评论区还是用不了。</p><h2 id="一-域名换了之前的评论去哪了"><a class="markdownIt-Anchor" href="#一-域名换了之前的评论去哪了"></a> 一、域名换了，之前的评论去哪了？</h2><p>当时我最关心两个问题，一个是之前大家留的评论还在不在，另一个是以后有人写了一大段话，点完发送，刷新一下到底还能不能看见。</p><p>要弄清楚这两个问题，得先把上次教程里的几个东西分开看。</p><table><thead><tr><th>我打开一篇文章时</th><th>谁在负责</th></tr></thead><tbody><tr><td>看到文章、图片和主题样式</td><td>Hexo 生成的静态网页</td></tr><tr><td>翻到页尾，看到输入框和表情</td><td>网页里的 Waline 客户端</td></tr><tr><td>请求这篇文章的评论、提交新留言</td><td>部署在 Vercel 上的 Waline 服务端</td></tr><tr><td>下次打开还能读到这条留言</td><td>数据库，之前我用的是 LeanCloud</td></tr></tbody></table><p>所以博客首页能打开，只说明前面那部分是好的。想知道后面出了什么问题，按一下 <code>F12</code>，在「网络」里筛选 <code>comment</code>，再刷新文章，直接看评论请求返回了什么。</p><p>这次我看到的是一个 500 错误，返回信息里有这么一句：</p><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">The app is archived, please restore it.</span><br></pre></td></tr></table></figure><p>好家伙，原来之前用来存评论的 LeanCloud 应用被归档了。这个时候就算我把域名续上，应用还是归档状态，评论照样读不出来。</p><h2 id="二-先把留言找回来再给它们搬个家"><a class="markdownIt-Anchor" href="#二-先把留言找回来再给它们搬个家"></a> 二、先把留言找回来，再给它们搬个家</h2><p>一开始我甚至想过，实在不行就从零开始吧。不过既然只是归档，那还是先恢复一下看看。</p><p>重新激活应用以后，评论接口恢复了，之前的留言也重新出现在了文章下面。看到那些熟悉的昵称，我又舍不得清空了。有的文章我自己都很久没点进去过了，看一眼下面的留言，反而能想起来当时为什么写它。</p><p>这次我把评论数据迁到了 <strong>Neon 的 PostgreSQL 数据库</strong>，原来部署在 Vercel 上的 Waline 继续用。这样博客里的评论框、回复方式和表情这些，大家都不用重新适应。</p><h3 id="怎么知道搬对了"><a class="markdownIt-Anchor" href="#怎么知道搬对了"></a> 怎么知道搬对了？</h3><p>举个例子，假如你在我之前那篇 Waline 教程下面回复了另一位读者，迁移以后，我希望看到的是你们两个人原来的对话。要是两条评论都还在，却各自变成了一条单独的留言，光看总数是发现不了的。</p><p>所以如果你也要迁移，我建议除了备份数据，再挑几篇有代表性的文章，记一下这些信息：</p><ul><li>文章原来的路径，尤其是带中文、空格和日期的链接。</li><li>一条有楼中楼的评论，记得核对谁回复了谁。</li><li>管理员账号和评论审核状态，看看后台还能不能正常管理。</li></ul><p>我这边在处理后面的 QQ 绑定时又查了一次，数据库里有 <strong>27 条评论、7 个用户</strong>。绑定前后评论数量没有变化，管理员也仍然只有一个。</p><h2 id="三-我这里能用国内网络下却发不出去"><a class="markdownIt-Anchor" href="#三-我这里能用国内网络下却发不出去"></a> 三、我这里能用，国内网络下却发不出去</h2><p>数据库恢复以后，又遇到了一个很容易忽略的问题。访问博客和发送评论，浏览器可能走的是两个完全不同的地址。</p><p>之前我已经用 Netlify 给博客做过中转，但如果评论框里填的还是 Vercel 的直连地址，那么点发送的那一下，浏览器依然要自己去访问 Vercel。</p><p>既然已经有了 Netlify，我就给评论接口也留了一个入口。下面是我在 <code>source/_redirects</code> 里加的规则，服务端域名用示例代替：</p><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">/waline-api/*  https://your-waline.vercel.app/:splat  200!</span><br></pre></td></tr></table></figure><p>然后在 Reimu 的 <code>_config.reimu.yml</code> 里，把 Waline 的地址指向这个入口：</p><figure class="highlight yaml"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br></pre></td><td class="code"><pre><span class="line"><span class="attr">waline:</span></span><br><span class="line">  <span class="attr">enable:</span> <span class="literal">true</span></span><br><span class="line">  <span class="attr">serverURL:</span> <span class="string">https://your-site.netlify.app/waline-api</span></span><br></pre></td></tr></table></figure><p>这里有个小细节，我的博客还可以直接从 GitHub Pages 打开。如果只填 <code>/waline-api</code>，从 GitHub Pages 进去的读者就会向 GitHub Pages 请求评论。代理规则配在 Netlify 上，所以我这里填的是带域名的完整地址。</p><p>按这套配置，读者提交留言时，请求经过的地方就是：</p><figure class="highlight text"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">文章页 → Netlify 的 /waline-api/ → Vercel 上的 Waline → Neon</span><br></pre></td></tr></table></figure><p>写这篇文章时，我又从这个入口请求了一次最近评论，接口返回了 <code>HTTP 200</code>、<code>errno: 0</code>，也确实读到了一条留言。至于你那边发得顺不顺，还得看实际网络。测试新留言时，最好发送后再换个浏览器打开同一篇文章看看。如果开了审核，也记得先去后台看一下待审核列表。</p><h2 id="四-最后卡在了我自己登录后台这一步"><a class="markdownIt-Anchor" href="#四-最后卡在了我自己登录后台这一步"></a> 四、最后卡在了我自己登录后台这一步</h2><p>前面折腾了半天，好不容易让大家能评论了，我自己却登不上评论后台了。</p><p>博客后台有一套账号，Waline 又有一套。重置完密码，看着那一长串随机字符，我当时就一个想法：<strong>能不能让我扫个 QQ 就进去啊？</strong></p><p>于是我给新做的博客后台加了 QQ 扫码登录。第一次扫完，页面很认真地告诉我，登录成功，当前账号没有评论管理权限。</p><p>这次提示倒是没错。我以前用 QQ 留言时已经有了一个普通账号，管理评论用的又是另一个账号。核对过两个账号以后，我把 QQ 登录关联到了原来的管理员，普通用户记录和原有评论都保留下来了。</p><p>以后再碰到类似问题，先看看自己到底登进了哪个账号，可以少重置几次密码。</p><h2 id="写在最后"><a class="markdownIt-Anchor" href="#写在最后"></a> 写在最后</h2><p>去年那篇教程写到评论框出现在网页上，基本就结束了。这次才算把它的后半段补上了。域名到期了怎么办，存留言的地方换了怎么办，自己这里能打开，读者那边却发不出去又怎么办。</p><p>现在这套方案用的是现有的免费地址，暂时省下了域名续费的钱。以后真要再搬一次家，我最想带走的，还是文章下面大家留下来的那些话。</p><p>如果你刚好翻到了这里，可以在下面留一句你是从哪篇文章认识这个小站的。顺便也帮我测测，修了这么久的评论区，到你这儿好不好用～</p>]]></content>
+      
+      
+      <categories>
+          
+          <category> hexo </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 编程开发 </tag>
+            
+            <tag> Waline </tag>
+            
+            <tag> Netlify </tag>
+            
+            <tag> PostgreSQL </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
+      <title>微雨译：PC 端实时翻译助手与安装指南</title>
+      <link href="/2026/12/28/%E5%BE%AE%E9%9B%A8%E8%AF%91%EF%BC%9APC%20%E7%AB%AF%E5%AE%9E%E6%97%B6%E7%BF%BB%E8%AF%91%E5%8A%A9%E6%89%8B%E4%B8%8E%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97-9fb65d/"/>
+      <url>/2026/12/28/%E5%BE%AE%E9%9B%A8%E8%AF%91%EF%BC%9APC%20%E7%AB%AF%E5%AE%9E%E6%97%B6%E7%BF%BB%E8%AF%91%E5%8A%A9%E6%89%8B%E4%B8%8E%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97-9fb65d/</url>
+      
+        <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><p>阅读外文资料时，在原文和翻译工具之间反复切换，容易打断思路。微雨译是一款面向 PC 端的实时翻译助手，适合希望在电脑上更方便地查看和理解外文内容的用户。</p><p>本文介绍项目的定位，并说明如何从 GitHub 项目页面查找安装包和安装说明。具体支持的系统、翻译方式和配置要求，请以项目页面及实际发布版本为准。</p><h2 id="微雨译能做什么"><a class="markdownIt-Anchor" href="#微雨译能做什么"></a> 微雨译能做什么</h2><p>微雨译的核心定位是 PC 端实时翻译。它关注的是电脑使用过程中的翻译需求：当遇到需要理解的外文内容时，借助翻译结果辅助阅读，减少在不同工具之间来回操作的负担。</p><p>实时翻译的价值并不只是把文字换成另一种语言，还在于尽量让翻译融入原有的阅读过程。比如阅读技术资料时，可以结合上下文理解术语；遇到难以确定的句子，也可以回到原文核对。</p><p>需要注意，实时翻译是一种辅助工具。专业术语、长句和有歧义的表达仍可能需要人工判断，尤其是涉及技术配置、法律或医疗等内容时，应以可靠的原始资料为准。</p><h2 id="在哪里下载"><a class="markdownIt-Anchor" href="#在哪里下载"></a> 在哪里下载</h2><p>微雨译的项目地址：</p><p><a href="https://github.com/Xy-0735/WeiYuYi">https://github.com/Xy-0735/WeiYuYi</a></p><p>打开项目页面后，建议先阅读首页说明，确认软件支持的操作系统、运行条件和使用方式。如果页面提供了发行版本，可以进入 <strong>Releases</strong>，查看版本说明和可下载的文件。</p><p>下载前可以留意以下几项：</p><ol><li>文件是否适用于自己的操作系统和设备架构。</li><li>版本说明中是否列出了安装前提或已知问题。</li><li>项目是否区分安装包、便携版或源代码，以及各自的使用说明。</li><li>是否需要额外配置翻译服务或其他依赖。</li></ol><p>如果项目页面没有提供适用于当前设备的安装包，请先查看项目文档中的其他安装方式，不要把源代码压缩包直接当作安装程序运行。</p><h2 id="安装与首次使用"><a class="markdownIt-Anchor" href="#安装与首次使用"></a> 安装与首次使用</h2><p>由于具体安装步骤可能随发布版本变化，建议按照下载文件对应的说明操作。可以参考下面的顺序：</p><ol><li>从项目页面确认支持的平台和运行要求。</li><li>进入项目提供的下载位置，选择适合自己电脑的文件。</li><li>阅读该版本附带的说明，按提示完成安装或解压。</li><li>启动软件，检查是否需要完成语言、翻译服务或其他初始配置。</li><li>用一小段熟悉的外文内容试用，确认翻译流程和结果符合预期。</li></ol><p>如果启动失败，先检查下载的版本是否与系统匹配，再查看项目文档中的依赖、常见问题和已有反馈。记录错误提示及使用的版本，有助于后续排查。</p><h2 id="使用时如何判断翻译结果"><a class="markdownIt-Anchor" href="#使用时如何判断翻译结果"></a> 使用时如何判断翻译结果</h2><p>开始使用后，可以先拿自己大致理解的短句做对照，观察工具如何处理常见词汇和句子结构。阅读技术文档时，建议保留对原文的关注：同一个英文词在不同领域可能有不同含义，翻译结果中的术语也未必与项目文档保持一致。</p><p>遇到配置项、命令名称、文件路径或专有名词时，尤其要核对原文。翻译可以帮助理解说明，但实际操作应以原始名称和项目文档为准。</p><p>如果软件需要连接外部翻译服务，使用前还应阅读对应的服务说明，了解需要提交哪些内容，以及相关的隐私和费用规则。涉及敏感信息的文本，先确认处理方式，再决定是否翻译。</p><h2 id="遇到问题怎么办"><a class="markdownIt-Anchor" href="#遇到问题怎么办"></a> 遇到问题怎么办</h2><p>遇到安装、启动或翻译问题时，可以先回到项目页面查阅说明和已有讨论。若项目开放了 Issues，也可以查看是否已有相同问题；准备反馈时，尽量写清使用的系统、软件版本、操作步骤和错误提示，同时注意去除账号、密钥等敏感信息。</p><p>微雨译希望解决的是日常电脑使用中的语言理解需求。具体体验和可用功能会随项目版本变化，建议从项目主页获取最新说明，再选择适合自己的使用方式。<br /><img src="/images/covers/reimu-9ebf4e82f6662c248608d47e.png" alt="" /></p>]]></content>
+      
+      
+      <categories>
+          
+          <category> 软件工具 </category>
+          
+      </categories>
+      
+      
+        <tags>
+            
+            <tag> 微雨译 </tag>
+            
+            <tag> 实时翻译 </tag>
+            
+            <tag> PC工具 </tag>
+            
+            <tag> 安装教程 </tag>
+            
+        </tags>
+      
+    </entry>
+    
+    
+    
+    <entry>
       <title>FileRenamer: A Refined and Powerful Desktop Batch File Renaming Tool</title>
       <link href="/2026/05/27/FileRenamer-%E6%89%B9%E9%87%8F%E6%96%87%E4%BB%B6%E9%87%8D%E5%91%BD%E5%90%8D%E5%B7%A5%E5%85%B7.en/"/>
       <url>/2026/05/27/FileRenamer-%E6%89%B9%E9%87%8F%E6%96%87%E4%BB%B6%E9%87%8D%E5%91%BD%E5%90%8D%E5%B7%A5%E5%85%B7.en/</url>

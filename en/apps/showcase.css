@@ -1,0 +1,29 @@
+#wy-products{--wy-line:color-mix(in srgb,currentColor 13%,transparent);line-height:1.65;text-align:left;padding:0 0 16px}
+#wy-products .wy-intro{margin:0 0 20px;font-size:15px}
+#wy-products a{display:flex;flex-direction:column;align-items:start;border-radius:19px;text-decoration:none!important;text-shadow:none;background-image:none;box-sizing:border-box;transition:transform .28s,border-color .28s,box-shadow .28s}
+#wy-products a:before,#wy-products a:after{display:none}
+#wy-products a:focus-visible{outline:3px solid var(--red-1,#e85c65);outline-offset:4px}
+#wy-products .wy-hero{position:relative;isolation:isolate;overflow:hidden;padding:clamp(24px,4vw,46px);background:#203444;color:white;min-height:300px;justify-content:center;gap:12px}
+#wy-products .wy-hero:before{display:block;content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0e172aeF 0%,#161c32b0 36%,#09193100 78%),url("/images/covers/reimu-9ebf4e82f6662c248608d47e.png") center 38%/cover;transition:transform .7s;opacity:1;width:100%;height:100%;border:0}
+#wy-products .wy-tag{font:600 12px/1.5 system-ui;letter-spacing:1.3px;color:#ffe1da}
+#wy-products .wy-hero strong{font-size:clamp(36px,4vw,52px);line-height:1.2;color:white}
+#wy-products .wy-hero .wy-copy{max-width:15em;font-size:16px;color:#fff}
+#wy-products .wy-go{margin-top:10px;padding:9px 18px;background:#fff4ee;border-radius:25px;color:#852f37;font-weight:bold;font-size:14px}
+#wy-products .wy-heading{display:flex;align-items:center;gap:11px;font-size:21px;font-weight:700;margin:30px 0 15px}
+#wy-products .wy-heading:before{content:"";width:5px;height:20px;border-radius:4px;background:var(--red-1,#ec5968)}
+#wy-products small{font:600 11px system-ui;letter-spacing:1.5px;opacity:.6}
+#wy-products .wy-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+#wy-products .web{grid-template-columns:repeat(3,minmax(0,1fr))}
+#wy-products .wy-item{color:inherit;padding:21px;gap:10px;border:1px solid var(--wy-line);background-color:color-mix(in srgb,var(--red-1,#ff6a76) 3%,transparent)}
+#wy-products .wy-item strong{color:inherit;font-size:18px;line-height:1.4}
+#wy-products .wy-symbol{display:grid;place-items:center;width:45px;height:45px;border-radius:14px;margin-bottom:4px;font:bold 22px system-ui}
+#wy-products svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
+#wy-products .blue{background:#e0ecff;color:#3456a9}
+#wy-products .amber{background:#ffecd3;color:#a35619}
+#wy-products .rose{background:#ffe4e7;color:#b53658}
+#wy-products .violet{background:#eae6ff;color:#7052ac}
+#wy-products .mint{background:#d8f3e8;color:#21735e}
+#wy-products .wy-copy{font-size:14px}
+#wy-products .wy-next{margin-top:auto;padding-top:10px;color:color-mix(in srgb,var(--red-1,#f95566) 70%,var(--color-default,#333));font-size:14px;font-weight:bold}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){#wy-products a:hover{transform:translateY(-4px);border-color:var(--red-1);box-shadow:0 9px 25px #a5334817}#wy-products .wy-hero:hover:before{transform:scale(1.04)}}
+@media(max-width:720px){#wy-products .wy-grid,#wy-products .web{grid-template-columns:1fr}#wy-products .wy-hero{min-height:345px;justify-content:flex-end;padding:22px}#wy-products .wy-hero:before{background-image:linear-gradient(0deg,#131931f5 0%,#10192f80 52%,transparent 90%),url("/images/covers/reimu-9ebf4e82f6662c248608d47e.png");background-position:32% center}#wy-products .wy-item{padding:18px}}

@@ -6,7 +6,7 @@
   <link href="https://xy-0735.github.io/atom.xml" rel="self"/>
   
   <link href="https://xy-0735.github.io/"/>
-  <updated>2026-05-27T13:37:49.799Z</updated>
+  <updated>2026-12-29T16:33:18.922Z</updated>
   <id>https://xy-0735.github.io/</id>
   
   <author>
@@ -15,6 +15,99 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>微雨手记｜我给自己的 Hexo 博客重做了一个后台</title>
+    <link href="https://xy-0735.github.io/2026/12/30/%E5%BE%AE%E9%9B%A8%E6%89%8B%E8%AE%B0%EF%BC%8C%E6%88%91%E7%BB%99%E8%87%AA%E5%B7%B1%E7%9A%84Hexo%E5%8D%9A%E5%AE%A2%E9%87%8D%E5%81%9A%E4%BA%86%E4%B8%80%E4%B8%AA%E5%90%8E%E5%8F%B0/"/>
+    <id>https://xy-0735.github.io/2026/12/30/%E5%BE%AE%E9%9B%A8%E6%89%8B%E8%AE%B0%EF%BC%8C%E6%88%91%E7%BB%99%E8%87%AA%E5%B7%B1%E7%9A%84Hexo%E5%8D%9A%E5%AE%A2%E9%87%8D%E5%81%9A%E4%BA%86%E4%B8%80%E4%B8%AA%E5%90%8E%E5%8F%B0/</id>
+    <published>2026-12-29T16:31:13.000Z</published>
+    <updated>2026-12-29T16:33:18.922Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;link rel=&quot;stylesheet&quot; class=&quot;aplayer-secondary-style-marker&quot; href=&quot;&#92;assets&#92;css&#92;APlayer.min.css&quot;&gt;&lt;script src=&quot;&#92;assets&#92;js&#92;APlayer.min.js&quot;</summary>
+        
+      
+    
+    
+    
+    <category term="hexo" scheme="https://xy-0735.github.io/categories/hexo/"/>
+    
+    
+    <category term="编程开发" scheme="https://xy-0735.github.io/tags/%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91/"/>
+    
+    <category term="作品分享" scheme="https://xy-0735.github.io/tags/%E4%BD%9C%E5%93%81%E5%88%86%E4%BA%AB/"/>
+    
+    <category term="网页设计" scheme="https://xy-0735.github.io/tags/%E7%BD%91%E9%A1%B5%E8%AE%BE%E8%AE%A1/"/>
+    
+    <category term="HexoPro" scheme="https://xy-0735.github.io/tags/HexoPro/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>域名到期后，我把博客的 Waline 评论区救回来了</title>
+    <link href="https://xy-0735.github.io/2026/12/30/%E5%9F%9F%E5%90%8D%E5%88%B0%E6%9C%9F%E5%90%8E%EF%BC%8C%E6%88%91%E6%8A%8A%E5%8D%9A%E5%AE%A2%E7%9A%84Waline%E8%AF%84%E8%AE%BA%E5%8C%BA%E6%95%91%E5%9B%9E%E6%9D%A5%E4%BA%86/"/>
+    <id>https://xy-0735.github.io/2026/12/30/%E5%9F%9F%E5%90%8D%E5%88%B0%E6%9C%9F%E5%90%8E%EF%BC%8C%E6%88%91%E6%8A%8A%E5%8D%9A%E5%AE%A2%E7%9A%84Waline%E8%AF%84%E8%AE%BA%E5%8C%BA%E6%95%91%E5%9B%9E%E6%9D%A5%E4%BA%86/</id>
+    <published>2026-12-29T16:31:12.000Z</published>
+    <updated>2026-12-29T16:32:19.511Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;link rel=&quot;stylesheet&quot; class=&quot;aplayer-secondary-style-marker&quot; href=&quot;&#92;assets&#92;css&#92;APlayer.min.css&quot;&gt;&lt;script src=&quot;&#92;assets&#92;js&#92;APlayer.min.js&quot;</summary>
+        
+      
+    
+    
+    
+    <category term="hexo" scheme="https://xy-0735.github.io/categories/hexo/"/>
+    
+    
+    <category term="编程开发" scheme="https://xy-0735.github.io/tags/%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91/"/>
+    
+    <category term="Waline" scheme="https://xy-0735.github.io/tags/Waline/"/>
+    
+    <category term="Netlify" scheme="https://xy-0735.github.io/tags/Netlify/"/>
+    
+    <category term="PostgreSQL" scheme="https://xy-0735.github.io/tags/PostgreSQL/"/>
+    
+  </entry>
+  
+  <entry>
+    <title>微雨译：PC 端实时翻译助手与安装指南</title>
+    <link href="https://xy-0735.github.io/2026/12/28/%E5%BE%AE%E9%9B%A8%E8%AF%91%EF%BC%9APC%20%E7%AB%AF%E5%AE%9E%E6%97%B6%E7%BF%BB%E8%AF%91%E5%8A%A9%E6%89%8B%E4%B8%8E%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97-9fb65d/"/>
+    <id>https://xy-0735.github.io/2026/12/28/%E5%BE%AE%E9%9B%A8%E8%AF%91%EF%BC%9APC%20%E7%AB%AF%E5%AE%9E%E6%97%B6%E7%BF%BB%E8%AF%91%E5%8A%A9%E6%89%8B%E4%B8%8E%E5%AE%89%E8%A3%85%E6%8C%87%E5%8D%97-9fb65d/</id>
+    <published>2026-12-28T12:47:34.000Z</published>
+    <updated>2026-12-28T13:00:27.246Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;link rel=&quot;stylesheet&quot; class=&quot;aplayer-secondary-style-marker&quot; href=&quot;&#92;assets&#92;css&#92;APlayer.min.css&quot;&gt;&lt;script src=&quot;&#92;assets&#92;js&#92;APlayer.min.js&quot;</summary>
+        
+      
+    
+    
+    
+    <category term="软件工具" scheme="https://xy-0735.github.io/categories/%E8%BD%AF%E4%BB%B6%E5%B7%A5%E5%85%B7/"/>
+    
+    
+    <category term="微雨译" scheme="https://xy-0735.github.io/tags/%E5%BE%AE%E9%9B%A8%E8%AF%91/"/>
+    
+    <category term="实时翻译" scheme="https://xy-0735.github.io/tags/%E5%AE%9E%E6%97%B6%E7%BF%BB%E8%AF%91/"/>
+    
+    <category term="PC工具" scheme="https://xy-0735.github.io/tags/PC%E5%B7%A5%E5%85%B7/"/>
+    
+    <category term="安装教程" scheme="https://xy-0735.github.io/tags/%E5%AE%89%E8%A3%85%E6%95%99%E7%A8%8B/"/>
+    
+  </entry>
   
   <entry>
     <title>FileRenamer: A Refined and Powerful Desktop Batch File Renaming Tool</title>
@@ -452,81 +545,6 @@
     <category term="编程开发" scheme="https://xy-0735.github.io/tags/%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91/"/>
     
     <category term="网页设计" scheme="https://xy-0735.github.io/tags/%E7%BD%91%E9%A1%B5%E8%AE%BE%E8%AE%A1/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>HexoブログをNetlifyにデプロイする完全ガイド：0から1へ、中国国内からのアクセス速度最適化</title>
-    <link href="https://xy-0735.github.io/2025/08/29/Hexo%E5%8D%9A%E5%AE%A2%E9%83%A8%E7%BD%B2Netlify%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97%EF%BC%9A%E4%BB%8E0%E5%88%B01%E4%BC%98%E5%8C%96%E5%9B%BD%E5%86%85%E8%AE%BF%E9%97%AE%E9%80%9F%E5%BA%A6/"/>
-    <id>https://xy-0735.github.io/2025/08/29/Hexo%E5%8D%9A%E5%AE%A2%E9%83%A8%E7%BD%B2Netlify%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97%EF%BC%9A%E4%BB%8E0%E5%88%B01%E4%BC%98%E5%8C%96%E5%9B%BD%E5%86%85%E8%AE%BF%E9%97%AE%E9%80%9F%E5%BA%A6/</id>
-    <published>2025-08-29T06:18:42.000Z</published>
-    <updated>2026-05-13T19:53:13.789Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;link rel=&quot;stylesheet&quot; class=&quot;aplayer-secondary-style-marker&quot; href=&quot;&#92;assets&#92;css&#92;APlayer.min.css&quot;&gt;&lt;script src=&quot;&#92;assets&#92;js&#92;APlayer.min.js&quot;</summary>
-        
-      
-    
-    
-    
-    <category term="hexo" scheme="https://xy-0735.github.io/categories/hexo/"/>
-    
-    
-    <category term="プログラミング開発" scheme="https://xy-0735.github.io/tags/%E3%83%97%E3%83%AD%E3%82%B0%E3%83%A9%E3%83%9F%E3%83%B3%E3%82%B0%E9%96%8B%E7%99%BA/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Hexo博客部署Netlify完全指南：从0到1优化国内访问速度</title>
-    <link href="https://xy-0735.github.io/2025/08/29/Hexo%E5%8D%9A%E5%AE%A2%E9%83%A8%E7%BD%B2Netlify%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97%EF%BC%9A%E4%BB%8E0%E5%88%B01%E4%BC%98%E5%8C%96%E5%9B%BD%E5%86%85%E8%AE%BF%E9%97%AE%E9%80%9F%E5%BA%A6/"/>
-    <id>https://xy-0735.github.io/2025/08/29/Hexo%E5%8D%9A%E5%AE%A2%E9%83%A8%E7%BD%B2Netlify%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97%EF%BC%9A%E4%BB%8E0%E5%88%B01%E4%BC%98%E5%8C%96%E5%9B%BD%E5%86%85%E8%AE%BF%E9%97%AE%E9%80%9F%E5%BA%A6/</id>
-    <published>2025-08-29T06:18:42.000Z</published>
-    <updated>2025-08-29T06:59:36.529Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;link rel=&quot;stylesheet&quot; class=&quot;aplayer-secondary-style-marker&quot; href=&quot;&#92;assets&#92;css&#92;APlayer.min.css&quot;&gt;&lt;script src=&quot;&#92;assets&#92;js&#92;APlayer.min.js&quot;</summary>
-        
-      
-    
-    
-    
-    <category term="hexo" scheme="https://xy-0735.github.io/categories/hexo/"/>
-    
-    
-    <category term="编程开发" scheme="https://xy-0735.github.io/tags/%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>Complete Guide to Deploying a Hexo Blog on Netlify: Optimizing Access Speed in China from 0 to 1</title>
-    <link href="https://xy-0735.github.io/2025/08/29/Hexo%E5%8D%9A%E5%AE%A2%E9%83%A8%E7%BD%B2Netlify%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97%EF%BC%9A%E4%BB%8E0%E5%88%B01%E4%BC%98%E5%8C%96%E5%9B%BD%E5%86%85%E8%AE%BF%E9%97%AE%E9%80%9F%E5%BA%A6/"/>
-    <id>https://xy-0735.github.io/2025/08/29/Hexo%E5%8D%9A%E5%AE%A2%E9%83%A8%E7%BD%B2Netlify%E5%AE%8C%E5%85%A8%E6%8C%87%E5%8D%97%EF%BC%9A%E4%BB%8E0%E5%88%B01%E4%BC%98%E5%8C%96%E5%9B%BD%E5%86%85%E8%AE%BF%E9%97%AE%E9%80%9F%E5%BA%A6/</id>
-    <published>2025-08-29T06:18:42.000Z</published>
-    <updated>2026-05-14T05:03:58.093Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;link rel=&quot;stylesheet&quot; class=&quot;aplayer-secondary-style-marker&quot; href=&quot;&#92;assets&#92;css&#92;APlayer.min.css&quot;&gt;&lt;script src=&quot;&#92;assets&#92;js&#92;APlayer.min.js&quot;</summary>
-        
-      
-    
-    
-    
-    <category term="hexo" scheme="https://xy-0735.github.io/categories/hexo/"/>
-    
-    
-    <category term="编程开发" scheme="https://xy-0735.github.io/tags/%E7%BC%96%E7%A8%8B%E5%BC%80%E5%8F%91/"/>
     
   </entry>
   
